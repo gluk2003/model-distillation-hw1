@@ -1,0 +1,41 @@
+Quality fp32: 806/872
+Quality int8: 803/872
+Benchmark fp32 round=0 S=256: mean=196.59 ms
+Benchmark fp32 round=0 S=64: mean=52.56 ms
+Benchmark fp32 round=0 S=32: mean=28.02 ms
+Benchmark fp32 round=0 S=128: mean=107.06 ms
+Benchmark int8 round=0 S=256: mean=163.11 ms
+Benchmark int8 round=0 S=64: mean=41.21 ms
+Benchmark int8 round=0 S=32: mean=21.13 ms
+Benchmark int8 round=0 S=128: mean=79.53 ms
+Benchmark int8 round=1 S=32: mean=21.39 ms
+Benchmark int8 round=1 S=256: mean=165.34 ms
+Benchmark int8 round=1 S=64: mean=41.27 ms
+Benchmark int8 round=1 S=128: mean=80.94 ms
+Benchmark fp32 round=1 S=32: mean=30.44 ms
+Benchmark fp32 round=1 S=256: mean=232.92 ms
+Benchmark fp32 round=1 S=64: mean=59.35 ms
+Benchmark fp32 round=1 S=128: mean=125.95 ms
+Benchmark fp32 round=2 S=256: mean=235.34 ms
+Benchmark fp32 round=2 S=128: mean=119.42 ms
+Benchmark fp32 round=2 S=64: mean=61.21 ms
+Benchmark fp32 round=2 S=32: mean=33.31 ms
+Benchmark int8 round=2 S=256: mean=171.36 ms
+Benchmark int8 round=2 S=128: mean=84.64 ms
+Benchmark int8 round=2 S=64: mean=46.62 ms
+Benchmark int8 round=2 S=32: mean=23.56 ms
+Benchmark int8 round=3 S=64: mean=42.40 ms
+Benchmark int8 round=3 S=128: mean=86.31 ms
+Benchmark int8 round=3 S=256: mean=175.47 ms
+Benchmark int8 round=3 S=32: mean=22.20 ms
+Benchmark fp32 round=3 S=64: mean=61.50 ms
+Benchmark fp32 round=3 S=128: mean=123.78 ms
+Benchmark fp32 round=3 S=256: mean=256.46 ms
+Benchmark fp32 round=3 S=32: mean=37.04 ms
+Memory fp32: warmed RSS=927.2 MiB
+Memory int8: warmed RSS=473.8 MiB
+Memory fp32: warmed RSS=928.4 MiB
+Memory int8: warmed RSS=504.2 MiB
+Memory fp32: warmed RSS=826.2 MiB
+Memory int8: warmed RSS=503.8 MiB
+All measurements completed

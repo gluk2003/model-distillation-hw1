@@ -1,0 +1,16 @@
+{
+  "variant": "int8",
+  "round": 1,
+  "length": 256,
+  "rss_before_load_bytes": 39993344,
+  "rss_after_load_bytes": 517259264,
+  "rss_warmed_bytes": 528711680,
+  "rss_inference_sampled_peak_bytes": 528842752,
+  "process_lifetime_peak_rss_bytes": 528842752,
+  "rss_sample_period_ms": 5,
+  "rss_samples": 1911,
+  "session_creation_seconds": 0.23101291700731963,
+  "providers": [
+    "CPUExecutionProvider"
+  ]
+}

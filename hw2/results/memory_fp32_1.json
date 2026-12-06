@@ -1,0 +1,16 @@
+{
+  "variant": "fp32",
+  "round": 1,
+  "length": 256,
+  "rss_before_load_bytes": 40058880,
+  "rss_after_load_bytes": 969555968,
+  "rss_warmed_bytes": 973455360,
+  "rss_inference_sampled_peak_bytes": 973635584,
+  "process_lifetime_peak_rss_bytes": 973635584,
+  "rss_sample_period_ms": 5,
+  "rss_samples": 2065,
+  "session_creation_seconds": 0.3041039169766009,
+  "providers": [
+    "CPUExecutionProvider"
+  ]
+}

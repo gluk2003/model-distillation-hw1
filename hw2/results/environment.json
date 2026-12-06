@@ -1,0 +1,69 @@
+{
+  "started_at": "2026-12-07T01:02:57.245310+03:00",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "macos": "26.3.1",
+  "machine": "arm64",
+  "python": "3.11.2 (main, Feb 16 2023, 02:55:59) [Clang 14.0.0 (clang-1400.0.29.202)]",
+  "cpu": "Apple M1",
+  "logical_cpus": 8,
+  "physical_cpus": 8,
+  "ram_bytes": 17179869184,
+  "packages": {
+    "torch": "2.6.0",
+    "transformers": "4.46.3",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.20.1",
+    "numpy": "1.26.4",
+    "huggingface-hub": "0.36.0",
+    "pyarrow": "18.1.0",
+    "psutil": "6.1.1"
+  },
+  "cpu_affinity": "not pinned; OS scheduler",
+  "power_state": "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=23461987)\t66%; discharging; 3:04 remaining present: true",
+  "provider": "CPUExecutionProvider",
+  "gpu_used": false,
+  "intra_op_threads": 4,
+  "inter_op_threads": 1,
+  "execution_mode": "ORT_SEQUENTIAL",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "allow_spinning": false,
+  "batch_size": 1,
+  "lengths": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "samples_per_round_per_length": 150,
+  "rounds": 4,
+  "warmup_per_length": 30,
+  "seed": 20261207,
+  "quality_order": "seeded shuffle, identical for both variants",
+  "benchmark_variant_order": [
+    [
+      "fp32",
+      "int8"
+    ],
+    [
+      "int8",
+      "fp32"
+    ],
+    [
+      "fp32",
+      "int8"
+    ],
+    [
+      "int8",
+      "fp32"
+    ]
+  ],
+  "timer": "perf_counter_ns; synchronous session.run only",
+  "memory_protocol": "three fresh processes per variant; S=256; 50 requests after warmup; 5 ms RSS sampling",
+  "script_sha256": {
+    "scripts/common.py": "cb9e47092353aded3e65cb1287cf3c929de77458738b0fc1c7647320b85c61ee",
+    "scripts/experiment.py": "68797e671dc977e35856dd012f4a231b3305a9a8e0accf5e2ae27bc64de3768f",
+    "scripts/prepare.py": "7ed7d67cc1a565e301913468c549288f93ef580626ed589dffd8bf93d811e4dd",
+    "scripts/summarize.py": "cf2dfbd27dba58e399757145607a3672d65dd9fbea5805fe6d0eaa8920b446ae"
+  },
+  "finished_at": "2026-12-07T01:14:29.797799+03:00"
+}

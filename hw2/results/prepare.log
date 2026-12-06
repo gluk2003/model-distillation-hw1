@@ -1,0 +1,5 @@
+Downloading pinned model and tokenizer
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 750.30it/s]
+Exporting FP32 to ONNX opset 17
+FP32 export parity passed: 36 inputs, max |delta|=0.00000477
+Prepared FP32 and INT8 models; provenance saved
