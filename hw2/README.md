@@ -44,4 +44,3 @@ python3.11 -m venv .venv
 ```
 
 В `results/latency_{fp32,int8}_{0..3}.csv` сохранены все 4800 нагрузочных измерений. `quality_*.csv` и `logits_*.npy` содержат результаты на каждом примере; `memory_*.json` — шесть отдельных запусков для памяти. `prepare.log` и `experiment.log` фиксируют ход выполненного запуска.
-
